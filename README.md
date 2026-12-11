@@ -10,6 +10,13 @@ descriptions of them. @status:impl/done
 @fact:NEUTRAL-METHOD-COMES-FROM-THE-CORE-DEPENDENCY The language-neutral method (manifesto, playbooks, mechanism specs)
 comes from its dependency `flow:org.vibevm.ai-native/core-ai-native`. @status:impl/done
 
+## Verify binding
+
+[Verify descriptor](verify-capability.toml) lists the command template.
+Supply one repository-relative test file. `@spec-jsdoc` names the existing `@implements` and `@verifies` tag family.
+See `rules/lead-bounded.md#verify-binding` in `flow:org.vibevm.sdd/bounded`
+for the binding format. Selection does not run tests or measure coverage.
+
 ## What ships {#what-ships}
 
 - @fact:SHIPS-FOUR-BINARIES **Four binaries** (this package's own Cargo workspace, `crates/`,
